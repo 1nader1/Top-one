@@ -5,23 +5,208 @@
       "name": "رياضي"
     },
     {
-      "id": "tshirt",
-      "name": "تيشيرتات"
+      "id": "cmwwpy4re",
+      "name": "كاجوال"
     },
     {
-      "id": "jacket",
-      "name": "جاكيتات"
+      "id": "cmwwpydvh",
+      "name": "سيمي كاجوال"
     },
     {
-      "id": "jeans",
-      "name": "جينز"
-    },
-    {
-      "id": "shirt",
-      "name": "قمصان"
+      "id": "cmwwpyl3r",
+      "name": "رسمي"
     }
   ],
   "products": [
+    {
+      "id": 117,
+      "name": "جاكيت",
+      "category": null,
+      "description": "",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#7d4b00",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwqh7qf-6bc3zq.webp"
+        },
+        {
+          "hex": "#827b6c",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwqh9ai-v5iedd.webp"
+        },
+        {
+          "hex": "#242424",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwqhaw1-izwed9.webp"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "name": "جاكيت",
+      "category": null,
+      "description": "",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwqctsm-thf6fy.webp"
+        },
+        {
+          "hex": "#fffddb",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwqcuw9-k3hgtw.webp"
+        },
+        {
+          "hex": "#171717",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwqcvyo-tqct2u.webp"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "name": "جاكيت",
+      "category": null,
+      "description": "",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#03abff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq8ey5-xhadax.webp"
+        },
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq8gix-biiyea.webp"
+        },
+        {
+          "hex": "#525252",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq8h6q-5xchz0.webp"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "name": "جاكيت",
+      "category": null,
+      "description": "",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#8c877e",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq4t9p-5f2xos.webp"
+        },
+        {
+          "hex": "#ffe8c4",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq4um2-g3lyto.webp"
+        },
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq4v8o-w1eybm.webp"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "name": "جاكيت",
+      "category": null,
+      "description": "",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq1kiv-81jdys.webp"
+        },
+        {
+          "hex": "#542300",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq1m5j-6i6ttd.webp"
+        },
+        {
+          "hex": "#ffc68a",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwq1mw1-mq30yj.webp"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "name": "جاكيت",
+      "category": null,
+      "description": "",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#7b6b48",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwpw6ze-cilrcg.webp"
+        },
+        {
+          "hex": "#000000",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwpw88p-w54js7.webp"
+        },
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwpw90e-fmsrf9.webp"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "name": "بوكسر آرماني",
+      "category": null,
+      "description": "بوكسر قطن مريح",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#000000",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwcg4cb-nzfo5q.webp"
+        },
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwcg5ll-7h9y6h.webp"
+        },
+        {
+          "hex": "#534d4b",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwcg62y-u4sxka.webp"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "name": "بوكسر كيلفن كلاين",
+      "category": null,
+      "description": "بوكسر قطني مريح",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#545454",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwchket-0t762f.webp"
+        },
+        {
+          "hex": "#000000",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwchlbe-sq0a4l.webp"
+        },
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwchlsr-puoatg.webp"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "name": "بوكسر لاكوست",
+      "category": null,
+      "description": "بوكسر قطني مريح",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#454ae3",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwbhte9-xpuboy.webp"
+        },
+        {
+          "hex": "#161616",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwbhute-pixg1n.webp"
+        },
+        {
+          "hex": "#ffffff",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/mwwbhvrz-7f2cnn.webp"
+        }
+      ]
+    },
     {
       "id": 108,
       "name": "سكارف",
@@ -821,7 +1006,7 @@
     {
       "id": 50,
       "name": "شنطة أديداس",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -846,7 +1031,7 @@
     {
       "id": 52,
       "name": "شنطة نايك",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -871,7 +1056,7 @@
     {
       "id": 51,
       "name": "شنطة بوما",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -896,7 +1081,7 @@
     {
       "id": 31,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -917,7 +1102,7 @@
     {
       "id": 32,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -934,7 +1119,7 @@
     {
       "id": 33,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -951,7 +1136,7 @@
     {
       "id": 34,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -968,7 +1153,7 @@
     {
       "id": 35,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -985,7 +1170,7 @@
     {
       "id": 36,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1006,7 +1191,7 @@
     {
       "id": 37,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1027,7 +1212,7 @@
     {
       "id": 38,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1048,7 +1233,7 @@
     {
       "id": 39,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1065,7 +1250,7 @@
     {
       "id": 40,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1086,7 +1271,7 @@
     {
       "id": 41,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1103,7 +1288,7 @@
     {
       "id": 42,
       "name": "جاكيت جينز فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1116,7 +1301,7 @@
     {
       "id": 43,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1133,7 +1318,7 @@
     {
       "id": 44,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1150,7 +1335,7 @@
     {
       "id": 45,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1163,7 +1348,7 @@
     {
       "id": 46,
       "name": "جاكيت فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1176,7 +1361,7 @@
     {
       "id": 1,
       "name": "جينز ليفايس كحلي",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1205,7 +1390,7 @@
     {
       "id": 6,
       "name": "حزام جلد طبيعي",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1226,7 +1411,7 @@
     {
       "id": 7,
       "name": "حذاء رسمي فاخر",
-      "category": "tshirt",
+      "category": null,
       "description": "جودة عالية واعتمادية",
       "active": true,
       "colors": [
@@ -1247,7 +1432,7 @@
     {
       "id": 30,
       "name": "حذاء رياضي Nike",
-      "category": "shirt",
+      "category": null,
       "description": "راحة وجودة عالية",
       "active": true,
       "colors": [
@@ -1268,7 +1453,7 @@
     {
       "id": 8,
       "name": "حذاء رياضي ASICS",
-      "category": "shirt",
+      "category": null,
       "description": "راحة وجودة عالية",
       "active": true,
       "colors": [
@@ -1289,7 +1474,7 @@
     {
       "id": 9,
       "name": "حذاء رياضي Adidas",
-      "category": "jeans",
+      "category": null,
       "description": "جودة عالية وتصميم مميز",
       "active": true,
       "colors": [
@@ -1306,7 +1491,7 @@
     {
       "id": 10,
       "name": "حذاء رياضي Adidas",
-      "category": "jeans",
+      "category": null,
       "description": "جودة عالية وتصميم مميز",
       "active": true,
       "colors": [
@@ -1323,7 +1508,7 @@
     {
       "id": 11,
       "name": "حذاء رياضي Adidas",
-      "category": "jeans",
+      "category": null,
       "description": "جودة عالية وتصميم مميز",
       "active": true,
       "colors": [
@@ -1340,7 +1525,7 @@
     {
       "id": 12,
       "name": "صندل Water Fish",
-      "category": "jacket",
+      "category": null,
       "description": "",
       "active": true,
       "colors": [
@@ -1361,7 +1546,7 @@
     {
       "id": 13,
       "name": "سلبر",
-      "category": "jacket",
+      "category": null,
       "description": "",
       "active": true,
       "colors": [
@@ -1378,7 +1563,7 @@
     {
       "id": 14,
       "name": "سلبر GYM",
-      "category": "jacket",
+      "category": null,
       "description": "",
       "active": true,
       "colors": [
@@ -1399,7 +1584,7 @@
     {
       "id": 15,
       "name": "كاب",
-      "category": "jacket",
+      "category": null,
       "description": "",
       "active": true,
       "colors": [

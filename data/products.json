@@ -19,6 +19,35 @@
   ],
   "products": [
     {
+      "id": 149,
+      "name": "جينز ليفايس 505",
+      "category": null,
+      "description": "",
+      "active": true,
+      "colors": [
+        {
+          "hex": "#6b93bd",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/my228kba-4e5f4g.webp"
+        },
+        {
+          "hex": "#7690a7",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/my228lgw-93cow7.webp"
+        },
+        {
+          "hex": "#43586b",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/my228lzv-urf3b1.webp"
+        },
+        {
+          "hex": "#223449",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/my228mia-l8urdz.webp"
+        },
+        {
+          "hex": "#000000",
+          "image": "https://gqhkmxulkjbdofmxssfh.supabase.co/storage/v1/object/public/product-images/my228n0o-k0hesg.webp"
+        }
+      ]
+    },
+    {
       "id": 148,
       "name": "بلوزة شتوية",
       "category": null,
